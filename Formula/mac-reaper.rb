@@ -1,9 +1,9 @@
 class MacReaper < Formula
   desc "Disk and memory watchdog for macOS, with a SwiftBar menu"
   homepage "https://darrenrabbs.github.io/reaper/"
-  url "https://github.com/darrenrabbs/reaper/archive/refs/tags/v3.0.0b5.tar.gz"
-  version "3.0.0b5"
-  sha256 "e139e0f2027fc4866d50e121e5dcbec3adb55d39f91dd9e526438abffa6e90bd"
+  url "https://github.com/darrenrabbs/reaper/archive/refs/tags/v3.0.0b6.tar.gz"
+  version "3.0.0b6"
+  sha256 "09fe0135f0c659741b2919edf8acc40570203f00ab95a17f797bb3641c82b0bd"
 
   depends_on :macos
 
