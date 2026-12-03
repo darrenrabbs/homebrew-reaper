@@ -8,10 +8,10 @@ class MacReaper < Formula
   depends_on :macos
 
   def install
-    libexec.install "mac-reaper.sh", "mac_reaper", "reaper.py", "tools"
-    (libexec/"mac-reaper.sh").chmod 0755
     bin.install "tools/mac-reaper"
     inreplace bin/"mac-reaper", "@LIBEXEC@", opt_libexec
+    libexec.install "mac-reaper.sh", "mac_reaper", "reaper.py", "tools"
+    (libexec/"mac-reaper.sh").chmod 0755
   end
 
   def caveats
